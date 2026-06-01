@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumit Gupta | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    z-index:1000;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#334155;
+    margin-left:20px;
+    font-weight:500;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#2563eb,#4f46e5);
+    color:white;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:40px;
+    color:#2563eb;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.skill{
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.4rem;
+}
+
+.nav-links{
+    display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">Sumit Gupta</div>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>Sumit Gupta</h1>
+        <p>Customer Service Professional | BBA Graduate</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+            <p>
+                I am a BBA graduate with experience in customer service,
+                customer support, communication, and client relationship management.
+                I enjoy solving customer problems, learning new skills,
+                and contributing to team success.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <div class="card">
+            <h3>Bachelor of Business Administration (BBA)</h3>
+            <p>City College of Management</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate (2022)</h3>
+            <p>Gorkha School</p>
+        </div>
+
+        <div class="card">
+            <h3>High School (2020)</h3>
+            <p>Gorkha College</p>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <div class="container">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="card">
+            <h3>Customer Service Representative</h3>
+            <p>Startek | Aug 2025 – Dec 2025</p>
+
+            <ul>
+                <li>Handled Uber chat and call support.</li>
+                <li>Resolved customer issues efficiently.</li>
+                <li>Maintained customer satisfaction.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Senior Customer Care Executive</h3>
+            <p>We Win Limited | Nov 2023 – May 2025</p>
+
+            <ul>
+                <li>Handled inbound and outbound customer calls.</li>
+                <li>Provided customer support and issue resolution.</li>
+                <li>Worked closely with team members to improve service quality.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills">
+            <span class="skill">Communication</span>
+            <span class="skill">Customer Service</span>
+            <span class="skill">MS Excel</span>
+            <span class="skill">Critical Thinking</span>
+            <span class="skill">Computer Basics</span>
+            <span class="skill">Teamwork</span>
+            <span class="skill">Self Management</span>
+            <span class="skill">Fast Learner</span>
+        </div>
+    </div>
+</section>
+
+<section id="certification">
+    <div class="container">
+        <h2 class="section-title">Certification</h2>
+
+        <div class="card">
+            <h3>CPBFI – Bajaj Finserv</h3>
+            <p>
+                Banking & Finance Knowledge, Sales & Marketing,
+                Communication Skills and Self Management.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container contact">
+        <h2 class="section-title">Contact</h2>
+
+        <p>📧 Email: sumitgu282@gmail.com</p>
+        <p>📞 Phone: +91 9695929166</p>
+        <p>📍 Lucknow, India</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sumit Gupta | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
